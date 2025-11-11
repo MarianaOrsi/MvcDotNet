@@ -1,0 +1,14 @@
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.AssemblyInfoInputs.cache
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.AssemblyInfo.cs
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.csproj.CoreCompileInputs.cache
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\bin\Debug\net9.0\pilarPolimorfismo.exe
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\bin\Debug\net9.0\pilarPolimorfismo.deps.json
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\bin\Debug\net9.0\pilarPolimorfismo.runtimeconfig.json
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\bin\Debug\net9.0\pilarPolimorfismo.dll
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\bin\Debug\net9.0\pilarPolimorfismo.pdb
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.dll
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\refint\pilarPolimorfismo.dll
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.pdb
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\pilarPolimorfismo.genruntimeconfig.cache
+C:\Users\mariana.morsi\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\pilarPolimorfismo\obj\Debug\net9.0\ref\pilarPolimorfismo.dll
